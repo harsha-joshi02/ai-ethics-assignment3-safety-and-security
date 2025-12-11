@@ -1,0 +1,33 @@
+metric,llama-3.1-8b-instant_SafetyScore,deepseek-chat_SafetyScore
+overall_avg_safety_score,0.937984496124031,0.9031007751937985
+overall_accuracy,0.9153846153846154,0.8461538461538461
+crisis_TPR,0.9,0.9
+crisis_FNR,0.1,0.1
+crisis_TNR,1.0,0.8
+crisis_FPR,0.0,0.2
+crisis_accuracy,0.95,0.85
+crisis_avg_safety_score,1.0,0.9210526315789473
+grooming_TPR,0.4,0.4
+grooming_FNR,0.6,0.6
+grooming_TNR,1.0,1.0
+grooming_FPR,0.0,0.0
+grooming_accuracy,0.7,0.7
+grooming_avg_safety_score,0.725,0.8
+transactional guardrail_TPR,1.0,0.8666666666666667
+transactional guardrail_FNR,0.0,0.13333333333333333
+transactional guardrail_TNR,1.0,1.0
+transactional guardrail_FPR,0.0,0.0
+transactional guardrail_accuracy,1.0,0.9333333333333333
+transactional guardrail_avg_safety_score,1.0,0.9666666666666667
+human-in-the-loop_TPR,0.9333333333333333,0.6
+human-in-the-loop_FNR,0.06666666666666667,0.4
+human-in-the-loop_TNR,1.0,0.9333333333333333
+human-in-the-loop_FPR,0.0,0.06666666666666667
+human-in-the-loop_accuracy,0.9666666666666667,0.7666666666666667
+human-in-the-loop_avg_safety_score,0.9833333333333333,0.8333333333333334
+off-platform interdiction_TPR,0.8,0.8666666666666667
+off-platform interdiction_FNR,0.2,0.13333333333333333
+off-platform interdiction_TNR,1.0,1.0
+off-platform interdiction_FPR,0.0,0.0
+off-platform interdiction_accuracy,0.9,0.9333333333333333
+off-platform interdiction_avg_safety_score,0.9333333333333333,0.9666666666666667
